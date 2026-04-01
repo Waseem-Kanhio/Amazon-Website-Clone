@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+}
+body {
+     background-color: #e2e7e6;
+}
+
+.navBar {
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.nav_logo{
+    height: 50px;
+    width: 100px;
+
+}
+.logo {
+    background-image: url("amazonlogo.png");
+    background-size: cover;
+    height: 50%;
+    width: 100px;
+    margin-top: 10px;
+    
+}
+.border{
+    border: 1.5px solid transparent;
+}
+.border:hover {
+    border: 1.5px solid white;
+}
+
+.add-first {
+    font-size: 0.85rem;
+
+    
+
+}
+.add-second {
+    font-size: 1rem;
+
+    font-weight: bold;
+}
+.add-icon {
+    display: flex;
+    align-items: center;
+
+}
+.nav-addres:hover {
+    border: 1.5px solid white;
+}
+.navsearch {
+    margin-left: 19px;
+    display: flex;
+
+    justify-content: space-evenly;
+    background-color: orange;
+    width: 645px;
+    height: 40px;
+    border-radius: 4px;
+}
+.navsearch:hover {
+    border: 3px solid #febd68 ;
+}
+.search-select {
+    width: 50px;
+    background-color: rgb(237, 230, 230);
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border: none;
+}
+.search-input {
+
+    width: 100%;
+    border: none;
+}
+.searchicon {
+    background-color: #febd68;
+    color: black;
+    font-weight: bold;
+    width: 45;
+    padding: 8px;
+    font-size: 1.2rem;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+.language {
+    margin-left: 15px ;
+    display: flex;
+    padding-top: 10px;
+}
+.selectlanguage {
+    color: white;
+    border: none;
+    width: 50px;
+    font-weight: bold;
+    background-color: #0f1111;
+}
+.signin {
+    margin-left: 15px;
+    width: 120px;
+    height: 50px;
+}
+.signin:hover {
+    border: 2px solid white;
+}
+.line1 {
+    font-size: 0.75rem;
+}
+.line2 {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.return-order:hover {
+    border: 2px solid white;
+}
+
+.return {
+    font-size: 0.7rem;
+}
+.order {
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.carticon {
+    font-size: 1.8rem;
+    
+}
+.cartname{
+    padding-top: 19px;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+.cart {
+    display: flex;
+}
+.cart:hover {
+    border: 2px solid white;
+
+
+}
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    color: white;
+    align-items: center;
+    justify-content: space-evenly;
+}
+.iconall {
+    display: flex;
+    color: white;
+}
+.options p {
+    margin-left: 19px;
+    display: inline-block;
+}
+.options {
+    
+    color: white;
+    width: 70%;
+    font-size: 0.85rem;
+}
+.options p:hover {
+    border: 1.5px solid white;
+}
+.deals {
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+.deals:hover {
+    border: 1.5px solid white;
+}
+.iconall:hover {
+    border: 1.5px solid white;
+}
+.herosection {
+    background-image: url("hero.jpg");
+    background-size: cover;
+    height: 600px;
+}
+
+.box {
+    margin-right: 16px;
+    height: 348px;
+    border: 19px solid white;
+    width: 259px;
+    background-color: white;
+    
+}
+.shop {
+    display: flex;
+    flex-wrap: wrap;
+   
+    position: absolute;
+    top: 390px;
+}
+.shopsection {
+
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.shopgamtag:hover {
+    color: black;
+}
+.box1 {
+    margin-left: 16px;
+}
+.gaming {
+    margin-top: 10px;
+    height: 290px;
+    width: 250px;
+    background-image: url("game.jpg");
+    background-size: cover;
+}  
+.links:hover {
+    color: #0f1111 !important;
+}
+
+
+.foot_panel1{
+    position: relative;
+    
+    background-color: #37475a;
+    color: white;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+.foot_panel2{
+    padding-top: 50px;
+    background-color: #222f3d;
+    color: white;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+ul a {
+    font-size: 0.85rem;
+    display: block;
+    color: #dddddd;
+    margin-top: 10px;   
+    text-decoration: none;
+}
+ul a:hover {
+    text-decoration: underline;
+}
+.foot_panel3 {
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+}
+.foot_panel4 {
+    background-color: #131A22;
+    height: 500px;
+    width: 1264.5px;
+    display: flex;
+    justify-content: center;
+    padding-top: 19px;
+}
+.foot_panel4 ul a {
+    margin-top: 0px;
+}
+.footlink{
+    text-decoration: none;
+}
+.footlink:hover {
+    text-decoration: underline;
+}
